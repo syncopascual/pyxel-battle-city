@@ -39,17 +39,17 @@ After completing a stage, the player has the option to continue to the next stag
 After a game over, the player can reset the game from their last checkpoint, which is saved after every certain number of stages (which can be edited in the `TankGame` class under the `checkpoint_distance` attribute, which is `1` by default).
 
 ### **Controls:**
-- Movement: [W,A,S,D] or Arrow keys
-- Shooting: [Space]
-- Force Reset: [Ctrl] + [R]
+- Movement: `[W,A,S,D]` or Arrow keys
+- Shooting: `[Space]`
+- Force Reset: `[Ctrl] + [R]`
   - Resets the entire game to initial conditions, i.e. the game will restart at Stage 1 (defined by a stage file), with lives and entities reset
-- Respawn/Reset: [R]
+- Respawn/Reset: `[R]`
   - If the player loses a life, and they still have lives remaining, they can press [R] to Respawn their tank, appearing at their designated spawn point defined in the stage file.
-  - Pressing [R] after a game over will load the last checkpoint.
-- Next level: [N], after completing a stage
-- Cheat code: [R] -> [T] -> [Y] -> [U] (pressed in sequence, does not need to be simultaneous)
+  - Pressing `[R]` after a game over will load the last checkpoint.
+- Next level: `[N]`, after completing a stage
+- Cheat code: `[R] -> [T] -> [Y] -> [U]` (pressed in sequence, does not need to be simultaneous)
   - Adds one life to the player’s current life total
-- End Program: [Esc]
+- End Program: `[Esc]`
 
 ### **Stage File Format**
 
@@ -121,7 +121,7 @@ The following values can be found in the `TankGame.enemy_types` attribute, which
   - `speed`: 1
   - `power`: 1
 
-**Powerup**
+### **Powerup**
 The powerup, represented by a heart, spawns when the player has defeated at least half of the maximum enemies that will be spawned in a stage. When collected, this item will award the player with an extra life.
 
 ## Additional details
