@@ -26,7 +26,7 @@ This is a Python Pyxel-based implementation of Battle City, a 2-D tank shooter v
     - game reset, level reset, next level functions
     - README.md overview, video demonstration
 
-### **Gameplay:**
+### **Gameplay**
 
 The objective of the game is to destroy enemy tanks while protecting the home base of the player. Use the `WASD keys` or the `Arrow keys` to move, and the `SPACEBAR` to shoot.
 
@@ -38,7 +38,7 @@ After completing a stage, the player has the option to continue to the next stag
 
 After a game over, the player can reset the game from their last checkpoint, which is saved after every certain number of stages (which can be edited in the `TankGame` class under the `checkpoint_distance` attribute, which is `1` by default).
 
-### **Controls:**
+### **Controls**
 - Movement: `[W,A,S,D]` or Arrow keys
 - Shooting: `[Space]`
 - Force Reset: `[Ctrl] + [R]`
